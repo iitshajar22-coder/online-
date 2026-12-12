@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Render Demo</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f3f0f5;
+            padding: 70px;
+        }
+
+        h1 {
+            color: #641c2d;
+        }
+
+        p {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Render!</h1>
+    <p>This website is hosted on the cloud.</p>
+    <p>Created for Cloud Computing 2026.</p>
+</body>
+</html>
